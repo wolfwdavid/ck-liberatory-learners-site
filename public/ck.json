@@ -1,0 +1,9 @@
+{
+	"slug": "liberatory-learners-site",
+	"name": "Liberatory Learners website",
+	"version": "1.0.0",
+	"blurb": "The school website: curriculum, live classes, recorded classes and worksheets.",
+	"repo": "wolfwdavid/ck-liberatory-learners-site",
+	"live": "https://wolfwdavid.github.io/ck-liberatory-learners-site/",
+	"data": { "kind": "site" }
+}
